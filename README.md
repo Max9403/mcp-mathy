@@ -148,7 +148,7 @@ keywords, colours, and `font: 1rem/1.5 system-ui` survive untouched.
 bun install
 bun run check   # tsc --noEmit
 bun run lint    # oxlint
-bun test        # 62 tests: prelude rules, the acceptance table, the catalog contract + stemmer
+bun test        # 67 tests: prelude rules, the acceptance table, matrix preview, the catalog contract + stemmer
 ```
 
 Engine cost ≈ 10 ms build, ≈ 8 ms per evaluation; built per call because relative units
